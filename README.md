@@ -53,8 +53,7 @@ The project focuses on creating a simple and engaging learning experience while 
 </p>
 
 <p align="center">
-  <img src="./screenshots/quiz.png" width="44%" alt="CourseFlow Quiz">
-  <img src="./screenshots/progress.png" width="44%" alt="CourseFlow Progress">
+  <img src="./screenshots/profile.png" width="90%" alt="CourseFlow Profile">
 </p>
 
 ---
