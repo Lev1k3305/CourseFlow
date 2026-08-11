@@ -1,79 +1,113 @@
-<div align="center">
-  <img src="public/icon.png" width="128" height="128" style="border-radius: 32px;" alt="CourseFlow Logo" />
-  
-  # 🚀 CourseFlow
-  
-  ### Интерактивная учебная платформа нового поколения в формате VK Mini App (VKMA)
-  
-  [![Next.js](https://img.shields.io/badge/Next.js-15.5-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-  [![VK Bridge](https://img.shields.io/badge/VK_Bridge-3.0-0077FF?style=for-the-badge&logo=vk&logoColor=white)](https://vk.com/dev/vk_bridge)
-  [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-  [![Firebase](https://img.shields.io/badge/Firebase-12.13-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
-  [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.0-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+# 🎓 CourseFlow
 
-  *Красивый, быстрый и отзывчивый инструмент для освоения ИИ, ООП-программирования и мобильной разработки прямо внутри ВКонтакте.*
-</div>
+<p align="center">
+  <strong>Interactive Learning Platform</strong>
+</p>
 
----
+<p align="center">
+  Modern web platform for interactive learning, practice and progress tracking.
+</p>
 
-## ✨ Уникальные Особенности и Возможности
-
-### 🔗 Официальная интеграция с VK Bridge
-* **Мгновенная инициализация**: Бесшовный старт приложения в мобильном клиенте без задержек.
-* **Автосинхронизация тем**: Полное динамическое переключение светлой/темной темы в реальном времени, идеально подстраивающееся под настройки темы ВКонтакте пользователя.
-* **Реальный профиль**: Загрузка имени, фамилии и аватара пользователя напрямую из его VK-аккаунта (`VKWebAppGetUserInfo`).
-
-### 🎨 Премиальный UX/UI и Дизайн
-* **Приветственная карусель (Onboarding)**: Великолепное интерактивное трехстраничное окно знакомства с плавными Framer Motion переходами и динамическими фоновыми градиентами.
-* **Плавающий Bottom Bar**: Удобная стеклянная (glassmorphic) нижняя панель навигации для мобильных экранов, спроектированная с учетом эргономики работы одним пальцем.
-* **Тактильный отклик (Tactile Scaling)**: Пружинный 3D-эффект нажатия (`transform: scale(0.97)`) на все кнопки, квизы и карточки для ощущения премиальности управления.
-
-### 🧠 Глубокий Интерактив и Практика
-* **Умные викторины**: Моментальная цветовая оценка ответов (изумрудная подсветка правильного и розовая — неверного) с мгновенным скрытием невыбранных вариантов и выводом красивых иконок галочки/крестика.
-* **Эффектный финиш урока**: Поздравительная анимированная карточка при прохождении практического задания с возможностью перехода к следующему уроку в один клик.
-* **Аналитические дашборды**: Недельные интерактивные графики прогресса, построенные на `Recharts`, в детальном меню профиля студента.
+<p align="center">
+  <a href="https://courseflow-sable.vercel.app/">🌐 Live Demo</a>
+  •
+  <a href="https://github.com/Lev1k3305/courseflow">💻 GitHub</a>
+</p>
 
 ---
 
-## 🛠 Технологический Стек
+## 🎓 About
 
-* **Фреймворк**: [Next.js 15 (App Router)](https://nextjs.org/)
-* **База данных и прогресс**: [Firebase & Firestore](https://firebase.google.com/)
-* **Стиль**: Vanilla CSS + [Tailwind CSS v4](https://tailwindcss.com/)
-* **Анимации**: [Framer Motion (Motion)](https://motion.dev/)
-* **Графика**: [Recharts (D3)](https://recharts.org/) & [Lucide Icons](https://lucide.dev/)
-* **VK API**: [@vkontakte/vk-bridge](https://vk.com/dev/vk_bridge)
+**CourseFlow** is an interactive educational web platform designed to make learning more engaging, structured and visual.
 
----
+The platform combines courses, lessons, interactive activities, quizzes and progress tracking in one modern interface.
 
-## 🚀 Быстрый старт локально
-
-### Требования
-Убедитесь, что у вас установлен **Node.js** версии `18.x` или выше.
-
-1. **Клонируйте проект и перейдите в его папку**:
-   ```bash
-   cd courseflow
-   ```
-
-2. **Установите все зависимости**:
-   ```bash
-   npm install
-   ```
-
-3. **Запустите сервер разработки**:
-   ```bash
-   npm run dev
-   ```
-
-4. **Откройте приложение**:
-   Перейдите по адресу **[https://courseflow-sable.vercel.app/](https://courseflow-sable.vercel.app/))** в вашем браузере.
+The project focuses on creating a simple and engaging learning experience while providing users with clear feedback about their learning progress.
 
 ---
 
+## ✨ Features
+
+- 🎓 Interactive learning experience
+- 📚 Courses and lessons
+- 🧠 Interactive quizzes
+- 📊 Progress tracking
+- 👤 User profile
+- 📈 Progress visualization
+- 🎨 Modern UI/UX
+- ⚡ Smooth animations
+- 📱 Responsive design
+- 🔥 Gamified learning experience
 
 ---
 
-<div align="center">
-  Разработано с заботой о пользователях и вниманием к мельчайшим деталям UI/UX. 🎓✨
-</div>
+## 🖥️ Screenshots
+
+<p align="center">
+  <img src="./screenshots/main.png" width="90%" alt="CourseFlow Main Screen">
+</p>
+
+<p align="center">
+  <img src="./screenshots/courses.png" width="44%" alt="CourseFlow Courses">
+  <img src="./screenshots/learning.png" width="44%" alt="CourseFlow Learning">
+</p>
+
+<p align="center">
+  <img src="./screenshots/quiz.png" width="44%" alt="CourseFlow Quiz">
+  <img src="./screenshots/progress.png" width="44%" alt="CourseFlow Progress">
+</p>
+
+---
+
+## 🛠️ Tech Stack
+## Frontend ##
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+## Backend & Database ##
+- Firebase
+- Firestore
+## UI & Visualization ##
+- Framer Motion
+- Recharts
+## Deployment ##
+- Vercel
+
+---
+
+## 🧠 Learning Experience
+
+CourseFlow is built around a simple learning flow:
+
+
+                    COURSEFLOW
+                         │
+                         ▼
+                  👤 User Profile
+                         │
+                         ▼
+                   📚 Choose Course
+                         │
+                         ▼
+                    📖 Lesson
+                         │
+                         ▼
+                   🧠 Practice
+                         │
+                         ▼
+                     📝 Quiz
+                         │
+                         ▼
+                   📊 Progress
+                         │
+                         ▼
+                  🎯 Continue Learning
+
+---
+
+<p align="center"> <a href="https://github.com/Lev1k3305"> <img src="https://img.shields.io/badge/GitHub-Lev1k3305-181717?style=for-the-badge&logo=github"> </a> <a href="https://www.instagram.com/prost0_proger/"> <img src="https://img.shields.io/badge/Instagram-prost0__proger-E4405F?style=for-the-badge&logo=instagram"> </a> <a href="https://www.tiktok.com/@prost0_proger"> <img src="https://img.shields.io/badge/TikTok-prost0__proger-000000?style=for-the-badge&logo=tiktok"> </a> </p>
+
+---
+
+<p align="center"> <strong>Idea → Design → Development → Working Product 🚀</strong> </p> <p align="center"> Built with ❤️ by <strong>Lev1k3305</strong> </p>
