@@ -106,6 +106,48 @@ CourseFlow is built around a simple learning flow:
 
 ---
 
+---
+
+## 🎯 Project Goals ##
+
+## The main goal of CourseFlow is to create a modern and engaging environment for learning IT and programming.
+
+The platform focuses on:
+
+- Structured learning
+- Interactive practice
+- Knowledge verification
+- Progress visualization
+- User engagement
+- Modern user experience
+
+---
+
+## 🔮 Future Development
+
+Planned directions for future versions:
+
+- 🤖 AI Learning Assistant
+- 🧠 AI-powered practice generation
+- 💻 AI Code Review
+- 🏆 Achievements and badges
+- 🔥 Learning streaks
+- 📚 Additional learning tracks
+- 📊 Advanced analytics
+- 👥 Community features
+- 💳 Premium subscriptions
+- 🎯 Personalized learning paths
+
+---
+
+## 📌 Project Status
+
+🟢 Active Development
+
+CourseFlow is evolving from an educational prototype into a full-featured independent learning platform.
+
+---
+
 <p align="center"> <a href="https://github.com/Lev1k3305"> <img src="https://img.shields.io/badge/GitHub-Lev1k3305-181717?style=for-the-badge&logo=github"> </a> <a href="https://www.instagram.com/prost0_proger/"> <img src="https://img.shields.io/badge/Instagram-prost0__proger-E4405F?style=for-the-badge&logo=instagram"> </a> <a href="https://www.tiktok.com/@prost0_proger"> <img src="https://img.shields.io/badge/TikTok-prost0__proger-000000?style=for-the-badge&logo=tiktok"> </a> </p>
 
 ---
